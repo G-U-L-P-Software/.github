@@ -23,7 +23,7 @@ A local AI chat application for Windows that brings multiple AI providers into o
 - Custom themes, backgrounds, and interface settings.
 - Local file-based storage, with API keys kept on your own PC.
 
-**Links:** [Source Code](https://github.com/G-U-L-P/Project---HAIL-CODING) · [Releases & Downloads](https://github.com/G-U-L-P/Project---HAIL-CODING/releases)
+**Links:** [Source Code](https://github.com/G-U-L-P-Software/Project---HAIL-CODING) · [Releases & Downloads](https://github.com/G-U-L-P-Software/Project---HAIL-CODING/releases)
 
 ---
 
@@ -43,7 +43,7 @@ A stylish, fully customizable habit tracker for Windows. Track daily routines, m
 - Backup and import options.
 - Local SQLite database storage.
 
-**Links:** [Source Code](https://github.com/G-U-L-P/habit_tracker_pro) · [Releases & Downloads](https://github.com/G-U-L-P/habit_tracker_pro/releases)
+**Links:** [Source Code](https://github.com/G-U-L-P-Software/habit_tracker_pro) · [Releases & Downloads](https://github.com/G-U-L-P-Software/habit_tracker_pro/releases)
 
 ---
 
@@ -63,7 +63,7 @@ A Python-based desktop application designed to demonstrate desktop automation an
 - Countdown timer with Start and Stop controls.
 - Persistent JSON-based data storage.
 
-**Links:** [Source Code](https://github.com/G-U-L-P/auto_texter_universal) · [Releases & Downloads](https://github.com/G-U-L-P/auto_texter_universal/releases)
+**Links:** [Source Code](https://github.com/G-U-L-P-Software/auto_texter_universal) · [Releases & Downloads](https://github.com/G-U-L-P-Software/auto_texter_universal/releases)
 
 *Auto Texter Pro is intended for educational and experimental purposes. Use automation responsibly and respect the rules and policies of the platforms you interact with.*
 
